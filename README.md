@@ -38,9 +38,9 @@ All meeting recordings and AI summaries can be found at [app.lfx.dev](https://ap
 
 ## Communication
 
-Reach out on the public Working Group [Discord channel](https://discord.com/channels/1461090924791595243/1565686945252773938). New to the AAIF Discord Server? [Join here](https://discord.com/invite/9zTwngHAMy).
+Join the public working group [mailing list](https://lists.aaif.io/g/wg-attestation-evidence): wg-attestation-evidence@lists.aaif.io
 
-The public mailing list is being set up and will be linked here.
+Reach out on the public Working Group [Discord channel](https://discord.com/channels/1461090924791595243/1565686945252773938). New to the AAIF Discord Server? [Join here](https://discord.com/invite/9zTwngHAMy).
 
 Need help? email: support@aaif.io.
 

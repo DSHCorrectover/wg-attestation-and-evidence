@@ -5,7 +5,7 @@ Welcome to the Agentic AI Foundation (AAIF) Attestation & Evidence Working Group
 ## Start here
 
 1. Join the public [AAIF Discord server](https://discord.com/invite/9zTwngHAMy) and the [Attestation & Evidence Discord channel](https://discord.com/channels/1461090924791595243/1565686945252773938).
-2. Join the working group in [LFX](https://app.lfx.dev). Joining adds you to the meeting invite and, once it is set up, the mailing list.
+2. Join the working group in [LFX](https://app.lfx.dev) and the public [mailing list](https://lists.aaif.io/g/wg-attestation-evidence).
 3. Read the [working group proposal](https://github.com/aaif/working-group-proposals/issues/6) and the [running meeting notes](https://docs.google.com/document/d/1kSbOTVfSX9Ru1cxKeMWaV6iGcoaXpLmed1dkMd2pZ2Y/edit?usp=sharing).
 4. Attend a Tuesday meeting (11:00AM ET). Use the link in the [README](README.md#meetings).
 5. Pick an open item from the [outstanding agenda](AGENDA.md), or introduce yourself in Discord or at a meeting.
