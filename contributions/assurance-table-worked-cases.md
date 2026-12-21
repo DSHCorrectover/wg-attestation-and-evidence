@@ -8,7 +8,7 @@ row can be discussed against a concrete, replayable case instead of an
 abstraction.
 
 **Source and provenance.** All vectors cited below live in the AMEP repository
-(`stafordtituss/amep`, MIT), directory `vectors/`, pinned at commit `69fb1a8aa9`
+(`stafordtituss/amep`, Apache-2.0 for code/schemas/vectors per LICENSE-CODE; spec text under Community Specification License 1.0), directory `vectors/`, pinned at commit `69fb1a8aa9`
 (2026-12-19) so the citations do not move when the suite does (per review
 suggestion; the suite adds vectors without renames). Replay runs the suite's
 own verifier: `python3 -I amep/verifier/python/amep_verifier.py --check
